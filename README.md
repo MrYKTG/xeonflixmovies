@@ -38,7 +38,7 @@ XeonFlix brings everything you watch into **one home screen and one search** —
 
 It is built for speed and simplicity on every screen: phone, tablet, desktop and TV. On mobile it behaves like a native app — add it to your home screen and launch it full-screen, with no app store and nothing to install.
 
-> **Live app → [xeonflix.site](https://xeonflix.site)**
+> **Live app → [xeonflix.site](https://xeonflix.pages.dev)**
 
 ---
 
@@ -51,7 +51,7 @@ It is built for speed and simplicity on every screen: phone, tablet, desktop and
 | 🗂️ **All sources, visible** | Every title lists its stream sources openly — tap the server you want and play. |
 | 🎞️ **A real video player** | Custom player with quality selection, audio-track switching and support for formats ordinary web players can't handle. |
 | 📱 **Every screen** | Responsive layout for phone, tablet, desktop and TV, in light and dark themes. |
-| 🌐 **4 languages** | Interface in English, Arabic, French and Malayalam, with subtitle support. |
+| 🌐 **4 languages** | Interface in English, Arabic, French and Hindi, with subtitle support. |
 | ⚡ **Fast by design** | A lightweight single-page app — pages open instantly, with no server round-trips. |
 | 🆓 **Free to use** | No subscription and no payment required to watch. |
 
