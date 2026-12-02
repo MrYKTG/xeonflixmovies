@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XeonFlix — Movies, TV Shows, Anime, Manga, Manhwa & Live TV</title>
+<meta name="description" content="XeonFlix — watch movies, TV shows, anime, manga, manhwa and live TV in one place. No mandatory sign-up. Start watching in seconds at xeonflix.site">
+<meta property="og:title" content="XeonFlix — All in one place">
+<meta property="og:description" content="Movies, TV Shows, Anime, Manga, Manhwa & Live TV. No mandatory sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tonystark0111.github.io/xeonmovies/">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23e50914'/><text x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'>X</text></svg>">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0f;--card:#14141d;--card2:#1a1a26;--red:#e50914;--red2:#ff2e3e;--text:#f5f5f7;--muted:#a1a1b3;--border:#262633}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:50;background:rgba(10,10,15,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:26px;font-weight:900;letter-spacing:.5px}
+.logo span{color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:12px 26px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s;border:0;cursor:pointer}
+.btn:hover{background:var(--red2);transform:translateY(-1px)}
+.btn.small{padding:9px 20px;font-size:14px}
+.btn.ghost{background:transparent;border:1px solid var(--border);color:var(--text)}
+.hero{padding:84px 0 64px;text-align:center;background:radial-gradient(900px 420px at 50% -60px,rgba(229,9,20,.28),transparent 65%)}
+.hero .badge{display:inline-block;border:1px solid var(--border);background:var(--card);color:var(--muted);padding:6px 14px;border-radius:999px;font-size:13px;margin-bottom:20px}
+.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.08;font-weight:900;letter-spacing:-1px}
+.hero h1 span{color:var(--red)}
+.hero p{color:var(--muted);font-size:clamp(16px,2.5vw,20px);max-width:680px;margin:20px auto 32px}
+.hero .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero .note{margin-top:16px;font-size:13px;color:var(--muted)}
+.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:44px auto 0;max-width:760px}
+.pill{border:1px solid var(--border);background:var(--card);padding:9px 18px;border-radius:999px;font-size:14px;font-weight:600}
+.pill b{color:var(--red);margin-right:6px}
+section{padding:64px 0}
+h2{font-size:clamp(26px,4.5vw,38px);font-weight:800;text-align:center;letter-spacing:-.5px}
+.sub{color:var(--muted);text-align:center;max-width:620px;margin:12px auto 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:26px}
+.card .icon{font-size:30px;margin-bottom:12px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:26px;text-align:center}
+.step .num{width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.step p{color:var(--muted);font-size:15px}
+details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 22px;margin-bottom:12px;max-width:780px;margin-left:auto;margin-right:auto}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin-top:8px;font-size:15px}
+.final{text-align:center;background:var(--card);border:1px solid var(--border);border-radius:24px;padding:52px 24px}
+.final h2{margin-bottom:12px}
+.final p{color:var(--muted);margin-bottom:28px}
+footer{border-top:1px solid var(--border);padding:32px 0 44px;color:var(--muted);font-size:13px;text-align:center}
+footer a{color:var(--text);font-weight:600}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav-in">
+  <div class="logo">XEON<span>FLIX</span></div>
+  <a class="btn small" href="https://xeonflix.site" target="_blank" rel="noopener">Watch Now</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="badge">Free to use · No mandatory sign-up</div>
+  <h1>Movies, TV, Anime &amp;<br><span>Live TV — all in one place</span></h1>
+  <p>XeonFlix brings movies, TV shows, anime, manga, manhwa and live TV together in one fast, clean app that works right in your browser — on phone, tablet and TV.</p>
+  <div class="cta-row">
+    <a class="btn" href="https://xeonflix.site" target="_blank" rel="noopener">▶ Start Watching — xeonflix.site</a>
+    <a class="btn ghost" href="#features">See what's inside</a>
+  </div>
+  <div class="note">Opens in your browser. Nothing to install.</div>
+  <div class="pills">
+    <div class="pill"><b>🎬</b>Movies</div>
+    <div class="pill"><b>📺</b>TV Shows</div>
+    <div class="pill"><b>⛩️</b>Anime</div>
+    <div class="pill"><b>📚</b>Manga</div>
+    <div class="pill"><b>📖</b>Manhwa</div>
+    <div class="pill"><b>🔴</b>Live TV</div>
+  </div>
+</div></header>
+
+<section id="features"><div class="wrap">
+  <h2>Why XeonFlix?</h2>
+  <p class="sub">Built for viewers who just want to press play — no accounts forced on you, no clutter, and a player that actually works.</p>
+  <div class="grid">
+    <div class="card"><div class="icon">👤</div><h3>Guest-first, no forced login</h3><p>Open the site and watch. Signing in is optional — only if you want your watchlist and history synced.</p></div>
+    <div class="card"><div class="icon">🎞️</div><h3>Real video player</h3><p>A full custom player with quality and audio-track switching, multiple playback engines, and support for formats other web players can't play.</p></div>
+    <div class="card"><div class="icon">🗂️</div><h3>Many sources, one tap</h3><p>Every title lists all its stream sources visibly — tap the server you want and play. No hidden menus, no dead-end dropdowns.</p></div>
+    <div class="card"><div class="icon">🔍</div><h3>Everything in one search</h3><p>Movies, series, anime, manga and manhwa — search once and find it, with rich details, cast, ratings and trailers.</p></div>
+    <div class="card"><div class="icon">📱</div><h3>Works on any screen</h3><p>Phone, tablet, desktop and TV — the layout adapts, and on mobile it feels like a native app.</p></div>
+    <div class="card"><div class="icon">🌐</div><h3>4 languages</h3><p>Interface in English, Arabic, French and Malayalam, with subtitles support for what you watch.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Start in 3 steps</h2>
+  <p class="sub">From here to watching takes under a minute.</p>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Open XeonFlix</h3><p>Go to <a href="https://xeonflix.site" target="_blank" rel="noopener" style="color:var(--red2);font-weight:700">xeonflix.site</a> in any browser.</p></div>
+    <div class="step"><div class="num">2</div><h3>Pick a title</h3><p>Browse the home rows or search for a movie, show, anime or channel.</p></div>
+    <div class="step"><div class="num">3</div><h3>Tap a source &amp; play</h3><p>Choose any visible stream source and press play. That's it.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Questions</h2>
+  <p class="sub"></p>
+  <details><summary>Is XeonFlix free?</summary><p>Yes — you can open the site and watch as a guest, with no mandatory sign-up.</p></details>
+  <details><summary>Do I need to install an app?</summary><p>No. XeonFlix runs in your browser. On your phone you can add it to your home screen and it behaves like an app.</p></details>
+  <details><summary>What can I watch on XeonFlix?</summary><p>Movies, TV shows, anime, manga, manhwa and live TV channels — all from one home screen and one search.</p></details>
+  <details><summary>Which site is this promotion page for?</summary><p>The live site is <a href="https://xeonflix.site" target="_blank" rel="noopener" style="color:var(--red2);font-weight:700">xeonflix.site</a>. This page (tonystark0111.github.io/xeonmovies) is just its public showcase.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="final">
+    <h2>Ready when you are</h2>
+    <p>Your next movie night is one tap away.</p>
+    <a class="btn" href="https://xeonflix.site" target="_blank" rel="noopener">▶ Watch on XeonFlix</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><a href="https://xeonflix.site" target="_blank" rel="noopener">xeonflix.site</a> · XeonFlix promotion page — hosted on GitHub Pages from <a href="https://github.com/TonyStark0111/xeonmovies" target="_blank" rel="noopener">TonyStark0111/xeonmovies</a></p>
+  <p style="margin-top:8px">XeonFlix is a discovery and playback interface. Media is provided by third-party sources; all titles and artwork belong to their respective owners.</p>
+</div></footer>
+</body>
+</html>
